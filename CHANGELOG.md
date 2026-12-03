@@ -1,5 +1,11 @@
 # Pix data admin Changelog
 
+## [1.0.50](https://github.com/1024pix/pix-data-admin/compare/v1.0.49...v1.0.50) (2026-12-03)
+
+### :arrow_up: Montée de version
+
+- [#74](https://github.com/1024pix/pix-data-admin/pull/74) Update dependency @hapi/hapi to v21.4.14 (root)
+
 ## [1.0.49](https://github.com/1024pix/pix-data-admin/compare/v1.0.48...v1.0.49) (2026-11-23)
 
 ### :arrow_up: Montée de version
