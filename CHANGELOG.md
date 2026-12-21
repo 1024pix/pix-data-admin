@@ -1,5 +1,11 @@
 # Pix data admin Changelog
 
+## [1.0.52](https://github.com/1024pix/pix-data-admin/compare/v1.0.51...v1.0.52) (2026-12-21)
+
+### :arrow_up: Montée de version
+
+- [#76](https://github.com/1024pix/pix-data-admin/pull/76) Update dependency eslint to v10.17.0 (root)
+
 ## [1.0.51](https://github.com/1024pix/pix-data-admin/compare/v1.0.50...v1.0.51) (2026-12-09)
 
 ### :arrow_up: Montée de version
